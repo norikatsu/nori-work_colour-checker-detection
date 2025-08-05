@@ -18,7 +18,7 @@ IMAGE_DIR = "images"
 def main():
 
     COLOUR_CHECKER_IMAGE_PATHS = glob.glob(
-        os.path.join(".", IMAGE_DIR  ,"chart_sample*.png")
+        os.path.join(".", IMAGE_DIR  ,"*.png")
     )
 
     print(COLOUR_CHECKER_IMAGE_PATHS)
