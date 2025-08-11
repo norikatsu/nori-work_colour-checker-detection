@@ -50,6 +50,10 @@ def main():
             )
             SWATCHES.append(swatch_colours)
 
+            # quadrilateral（四隅座標）の表示を追加
+            print(f"画像 {idx} のカラーチェッカー四隅座標:")
+            print(quadrilateral)
+
             # Using the additional data to plot the colour checker and masks.
             masks_i = np.zeros(colour_checker_image.shape)
             for mask in swatch_masks:
